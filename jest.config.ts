@@ -173,6 +173,10 @@ const config: Config = {
     "<rootDir>/.next",
    ],
 
+  // moduleNameMapper: {
+  //   "^@/(.*)$": "<rootDir>/src/$1",
+  // },
+
   // The regexp pattern or array of patterns that Jest uses to detect test files
   // testRegex: [],
 

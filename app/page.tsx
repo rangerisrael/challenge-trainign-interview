@@ -1,9 +1,10 @@
 import React from 'react'
+import { Counter } from './component/Counter'
 
 const Page = () => {
   return (
     <div>
-      Testing Jest
+     <Counter/>
     </div>
   )
 }
