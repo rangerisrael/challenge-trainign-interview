@@ -1,10 +1,14 @@
 import React from 'react'
 import { Counter } from './component/Counter'
+import { CounterProvider } from './common/provider/counter.provider'
+import GlobalCounter from './component/Counter/GlobalCounter'
 
 const Page = () => {
   return (
     <div>
-     <Counter/>
+      <CounterProvider>
+          <GlobalCounter/>
+      </CounterProvider>
     </div>
   )
 }

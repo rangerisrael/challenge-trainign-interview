@@ -22,6 +22,8 @@ Task 2: State Management
 Modify the Counter component to use React state to manage the number.
 Create a new functional component called App that renders two instances of the Counter component. Each instance should have its own independent state.
 Add a "Reset" button to each Counter component that resets its state to 0 when clicked.
+
+
 Task 3: API Integration
 
 Fetch and display data from a JSON API using the fetch API or a library like Axios.

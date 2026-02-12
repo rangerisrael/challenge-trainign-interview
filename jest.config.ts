@@ -173,6 +173,10 @@ const config: Config = {
     "<rootDir>/.next",
    ],
 
+  moduleNameMapper: {
+    '^@/(.*)$': '<rootDir>/$1',
+  },
+
   // moduleNameMapper: {
   //   "^@/(.*)$": "<rootDir>/src/$1",
   // },
