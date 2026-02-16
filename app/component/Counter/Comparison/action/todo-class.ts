@@ -62,10 +62,3 @@ export class Todos{
 
 
 }
-
-
-export const insertAction = async()=>{
-    'use server'
-    const todos = new Todos();
-    return await todos.insertMultipleTodos();
-}
