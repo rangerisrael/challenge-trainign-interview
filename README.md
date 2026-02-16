@@ -30,3 +30,12 @@ setupAfterEnv:["<rootDir>/jest.setup.ts"]
 
 git add -A && git commit -m "name of commit" && git push 
 git add -A && git commit --amend -m  "name of commit" 
+
+
+https://www.ovhcloud.com/asia/vps/
+
+proxmox
+
+
+
+ganito set up namin as simple only  dedicated server + proxmox tapos cloudflared
